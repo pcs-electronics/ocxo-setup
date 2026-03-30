@@ -21,6 +21,16 @@ It is built with:
 - Tokio for background async work
 - `tokio-serial` for host-side USB serial transport
 
+## Screenshots
+
+### Linux
+
+![Linux screenshot](images/screenshot-linux.png)
+
+### Windows
+
+![Windows screenshot](images/screenshot-windows.jpeg)
+
 ## Device Notes
 
 - The target hardware is a low-noise, oven-stabilized 3-channel clock source covering roughly `330 kHz` to `330 MHz`.
