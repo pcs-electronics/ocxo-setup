@@ -1,0 +1,14 @@
+[package]
+name = "ocxo_setup"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "ocxo-setup"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.33.3", features = ["wgpu"] }
+egui = "0.33.3"
+tokio = { version = "1.50.0", features = ["io-util", "macros", "rt-multi-thread", "sync", "time"] }
+tokio-serial = "5.4.5"

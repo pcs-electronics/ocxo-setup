@@ -1,0 +1,24 @@
+/target
+/.codex
+
+# Editor state
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
+.envrc
+.direnv/
+
+# Logs
+*.log
